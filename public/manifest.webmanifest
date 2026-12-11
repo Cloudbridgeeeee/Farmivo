@@ -1,0 +1,16 @@
+{
+  "name": "Farmivo",
+  "short_name": "Farmivo",
+  "description": "AI crop supply forecasting for food processors and aggregators that combines field registrations, planting dates, satellite observations and weather to predict harvest volumes and arrival dates across smallholder networks.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f2e8",
+  "theme_color": "#f5f2e8",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

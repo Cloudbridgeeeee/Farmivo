@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <radialGradient id="r" cx="0.8" cy="0" r="0.9"><stop offset="0" stop-color="#4c7a26" stop-opacity=".35"/><stop offset="1" stop-color="#f5f2e8" stop-opacity="0"/></radialGradient>
+    <radialGradient id="r2" cx="0.05" cy="1" r="0.7"><stop offset="0" stop-color="#c06d23" stop-opacity=".25"/><stop offset="1" stop-color="#f5f2e8" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#f5f2e8"/>
+  <rect width="1200" height="630" fill="url(#r)"/>
+  <rect width="1200" height="630" fill="url(#r2)"/>
+  <g transform="translate(80 90) scale(1.4)"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4c7a26"/><stop offset="1" stop-color="#c06d23"/></linearGradient></defs><path d="M10 54C10 26 28 8 56 8c0 28-18 46-46 46z" fill="url(#g)"/><path d="M14 50L44 20" stroke="#d8b13f" stroke-width="4" stroke-linecap="round"/></g>
+  <text x="190" y="150" font-family="Young Serif, sans-serif" font-size="54" font-weight="600" fill="#1d2416">Farmivo</text>
+  <text x="80" y="330" font-family="Young Serif, sans-serif" font-size="72" font-weight="400" fill="#1d2416">Plan crop supply before</text>
+  <text x="80" y="414" font-family="Young Serif, sans-serif" font-size="72" font-weight="400" fill="#1d2416">procurement season.</text>
+  <text x="80" y="560" font-family="monospace" font-size="24" fill="#4c7a26" letter-spacing="4">AI  ·  AGRITECH  ·  SUPPLY CHAIN INTELLIGENCE</text>
+</svg>

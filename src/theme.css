@@ -1,0 +1,31 @@
+/* Generated from src/config/business.ts — edit the theme there. */
+@theme {
+  --font-display: "Young Serif", ui-serif, Georgia, serif;
+  --font-sans: "Figtree", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: "DM Mono", ui-monospace, "SF Mono", Menlo, monospace;
+
+  --color-canvas: #f5f2e8;
+  --color-surface: #fffcf3;
+  --color-raised: #ebe5d4;
+  --color-ink: #1d2416;
+  --color-soft: #4e5843;
+  --color-faint: #858b78;
+  --color-line: #2a3320;
+  --color-accent: #4c7a26;
+  --color-accent2: #c06d23;
+  --color-accent3: #d8b13f;
+  --color-on-accent: #fbfff4;
+  --color-good: #3f8a46;
+  --color-warn: #c98a17;
+  --color-bad: #bf3e2d;
+
+  --radius-card: 26px;
+  --radius-ctl: 14px;
+  --radius-btn: 999px;
+}
+
+:root {
+  color-scheme: light;
+  --display-weight: 400;
+  --display-tracking: -0.02em;
+}

@@ -1,4 +1,4 @@
-# Farmivo — proposed AWS architecture
+# Farmivo: proposed AWS architecture
 
 Farmivo is designed on AWS so satellite imagery, weather data and field records are processed at scale, and each buyer's grower network stays private.
 
@@ -53,16 +53,16 @@ Drafts weekly supply briefings and answers questions about the season, grounded 
 
 ## Principles
 
-- **Grower data protected** — Farmer details stay with the buyer who registered them.
-- **Uncertainty shown** — Cloud cover and missing data widen the forecast range visibly.
-- **Season-scale compute** — Imagery processing scales up at peak and down off-season.
+- **Grower data protected**. Farmer details stay with the buyer who registered them.
+- **Uncertainty shown**. Cloud cover and missing data widen the forecast range visibly.
+- **Season-scale compute**. Imagery processing scales up at peak and down off-season.
 
 ## Safeguards
 
-- **Buyers decide** — Farmivo recommends schedules. Procurement teams approve every plan.
-- **Ranges, not promises** — Every forecast has a confidence range, and low-confidence areas are marked.
-- **Not a farmer score** — Forecasts are used for planning, never to rate, price or exclude individual farmers.
-- **Private grower data** — Grower and field data are encrypted and never shared across buyers.
+- **Buyers decide**. Farmivo recommends schedules. Procurement teams approve every plan.
+- **Ranges, not promises**. Every forecast has a confidence range, and low-confidence areas are marked.
+- **Not a farmer score**. Forecasts are used for planning, never to rate, price or exclude individual farmers.
+- **Private grower data**. Grower and field data are encrypted and never shared across buyers.
 
 ## MVP scope
 

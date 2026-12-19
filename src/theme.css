@@ -1,31 +1,34 @@
-/* Generated from src/config/business.ts — edit the theme there. */
+/* Brand tokens for Farmivo. Soil brown and sprout green: the ground and what grows from it.
+   Generated from the theme in src/config/business.ts. */
 @theme {
-  --font-display: "Young Serif", ui-serif, Georgia, serif;
-  --font-sans: "Figtree", ui-sans-serif, system-ui, -apple-system, sans-serif;
-  --font-mono: "DM Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  --font-display: "Outfit", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-sans: "Outfit", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, "SF Mono", Menlo, monospace;
 
-  --color-canvas: #f5f2e8;
-  --color-surface: #fffcf3;
-  --color-raised: #ebe5d4;
-  --color-ink: #1d2416;
-  --color-soft: #4e5843;
-  --color-faint: #858b78;
-  --color-line: #2a3320;
-  --color-accent: #4c7a26;
-  --color-accent2: #c06d23;
-  --color-accent3: #d8b13f;
-  --color-on-accent: #fbfff4;
-  --color-good: #3f8a46;
-  --color-warn: #c98a17;
-  --color-bad: #bf3e2d;
+  --color-canvas: #f6f2ea;
+  --color-surface: #fcfaf7;
+  --color-raised: #e7e3db;
+  --color-ink: #1e1610;
+  --color-soft: #5a544d;
+  --color-faint: #958f88;
+  --color-line: #1e1610;
+  --color-accent: #5a3a1e;
+  --color-accent2: #a8d672;
+  --color-accent3: #dbe8c1;
+  --color-mint: #e2dacf;
+  --color-deep: #412a16;
+  --color-on-accent: #f6f2ea;
+  --color-good: #2f7d5b;
+  --color-warn: #c98a1e;
+  --color-bad: #c2412d;
 
-  --radius-card: 26px;
-  --radius-ctl: 14px;
+  --radius-card: 22px;
+  --radius-ctl: 12px;
   --radius-btn: 999px;
 }
 
 :root {
   color-scheme: light;
-  --display-weight: 400;
-  --display-tracking: -0.02em;
+  --display-weight: 600;
+  --display-tracking: -0.03em;
 }
